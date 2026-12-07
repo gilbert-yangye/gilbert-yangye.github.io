@@ -1,0 +1,487 @@
+# Publications, transcribed from Yang_Gilbert_Ye_CV.pdf (Dec 2026 CV).
+# One flat list. `type` is journal | conference | preprint | patent.
+# File order within each type = display order (newest first).
+# Authors: "Y. Ye" is bolded automatically. A trailing "**" marks a graduate
+# student supervised by Y. Ye (CV convention) and renders as a marker.
+# `stage` (optional) = learning | collaboration | understanding | assistance.
+# `doi` renders as https://doi.org/<doi>; `arxiv` as https://arxiv.org/abs/<id>;
+# `url` is used as-is.
+# Links marked "(prev. site)" are not in the CV; they come from the previous
+# publications page on this website.
+
+# ---------------------------------------------------------------- Journals
+- id: J24
+  type: journal
+  authors: ["X. Hu**", "Y. Ye"]
+  title: "Physics-Grounded Rapid Grasp Pose Synthesis for Novel Objects"
+  venue: "Advanced Robotics Research, in press"
+  year: 2026
+  doi: "10.1002/adrr.70197"
+  stage: learning
+
+- id: J23
+  type: journal
+  authors: ["D. Fruet", "M. Bombieri", "E. Ordali", "S. Yule", "V. Unhelkar", "D. Leff", "G. Mylonas", "P. Pietrini", "Y. Ye", "R. Naik", "G. Nollo", "R. Dias", "M. Zenati"]
+  title: "Cognitive Digital Twins in Surgery: Insights from an International Multidisciplinary Workshop"
+  venue: "IEEE Transactions on Medical Robotics and Bionics"
+  year: 2026
+  url: "https://ieeexplore.ieee.org/abstract/document/11739720"
+  stage: understanding
+
+- id: J22
+  type: journal
+  authors: ["V. Ransing", "J. Park", "Y. Ye", "H. Park", "S. Kim", "J. Du", "D. Srinivasan"]
+  title: "Efficacy of Virtual Reality-Based Approach for Users to Understand the Potential Benefits and Limitations of Using Exoskeletons"
+  venue: "Human Factors, 67(11), 1136–1151"
+  year: 2025
+  doi: "10.1177/00187208251346627"
+  stage: assistance
+
+- id: J21
+  type: journal
+  authors: ["T. Uthai", "T. Zhou", "Y. Ye", "H. You", "J. Du"]
+  title: "Haptics-Based Robot Teleoperation for Soft Object Manipulation"
+  venue: "Journal of Construction Engineering and Management, 151(5), 04025028"
+  year: 2025
+  doi: "10.1061/JCEMD4.COENG-15819"
+  stage: collaboration
+
+- id: J20
+  type: journal
+  authors: ["Y. Ye", "T. Zhou", "Q. Zhu", "W. Vann", "J. Du"]
+  title: "Brain Functional Connectivity under Teleoperation Latency: A fNIRS Study"
+  venue: "Frontiers in Neuroscience, 18, 1416719"
+  year: 2024
+  doi: "10.3389/fnins.2024.1416719"
+  stage: understanding
+
+- id: J19
+  type: journal
+  authors: ["Y. Ye", "H. You", "J. Du"]
+  title: "Real-Time Muscle-Level Haptic Feedback for Enhanced Welding Learning: An sEMG-Based Approach"
+  venue: "Journal of Construction Engineering and Management, 150(12), 04024178"
+  year: 2024
+  doi: "10.1061/JCEMD4.COENG-15475"
+  stage: assistance
+
+- id: J18
+  type: journal
+  authors: ["H. You", "T. Zhou", "Q. Zhu", "Y. Ye", "J. Du"]
+  title: "Embodied AI for Dexterity-Capable Construction Robots: DEXBOT Framework"
+  venue: "Advanced Engineering Informatics, 62, 102572"
+  year: 2024
+  doi: "10.1016/j.aei.2024.102572"
+  stage: learning
+
+- id: J17
+  type: journal
+  authors: ["J. Park", "Y. Ye", "J. Du", "D. Srinivasan"]
+  title: "Virtual Reality Simulation of Exoskeleton-Assistance for Manual Material Handling"
+  venue: "IEEE Access, 12, 105470–105480"
+  year: 2024
+  doi: "10.1109/ACCESS.2024.3434721"
+  stage: assistance
+
+- id: J16
+  type: journal
+  authors: ["Y. Ye", "P. Xia", "F. Xu", "J. Du"]
+  title: "Enhance Kinesthetic Experience in Perceptual Learning for Welding Motor Skill Acquisition With Virtual Reality and Robot-Based Haptic Guidance"
+  venue: "IEEE Transactions on Haptics, 17(4), 771–781"
+  year: 2024
+  doi: "10.1109/TOH.2024.3432835"
+  stage: assistance
+
+- id: J15
+  type: journal
+  authors: ["J. Wu", "Y. Ye", "J. Du"]
+  title: "Autonomous Drones in Urban Navigation: Autoencoder Learning Fusion for Aerodynamics"
+  venue: "Journal of Construction Engineering and Management, 150(7), 04024067"
+  year: 2024
+  doi: "10.1061/JCEMD4.COENG-14787"
+
+- id: J14
+  type: journal
+  authors: ["P. Xia", "T. Zhou", "Y. Ye", "J. Du"]
+  title: "Human Autonomy Teaming for ROV Shared Control"
+  venue: "Journal of Computing in Civil Engineering, 38(4), 04024015"
+  year: 2024
+  doi: "10.1061/JCCEE5.CPENG-5756"
+  stage: collaboration
+
+- id: J13
+  type: journal
+  authors: ["T. Zhou", "Y. Ye", "Q. Zhu", "W. Vann", "J. Du"]
+  title: "Neural Dynamics of Delayed Feedback in Robot Teleoperation: Insights from fNIRS Analysis"
+  venue: "Frontiers in Human Neuroscience, 18, 1338453"
+  year: 2024
+  doi: "10.3389/fnhum.2024.1338453"
+  stage: understanding
+
+- id: J12
+  type: journal
+  authors: ["H. You", "F. Xu", "Y. Ye", "P. Xia", "J. Du"]
+  title: "Adaptive LiDAR Scanning Based on RGB Information"
+  venue: "Automation in Construction, 160, 105337"
+  year: 2024
+  doi: "10.1016/j.autcon.2024.105337"
+  stage: learning
+
+- id: J11
+  type: journal
+  authors: ["J. Du", "W. Vann", "T. Zhou", "Y. Ye", "Q. Zhu"]
+  title: "Sensory Manipulation as a Countermeasure to Robot Teleoperation Delays: System and Evidence"
+  venue: "Scientific Reports, 14(1), 4333"
+  year: 2024
+  doi: "10.1038/s41598-024-54734-1"
+  stage: collaboration
+
+- id: J10
+  type: journal
+  authors: ["J. Wu", "Y. Ye", "J. Du"]
+  title: "Multi-Objective Reinforcement Learning for Autonomous Drone Navigation in Urban Areas with Wind Zones"
+  venue: "Automation in Construction, 158, 105253"
+  year: 2024
+  doi: "10.1016/j.autcon.2023.105253"
+
+- id: J09
+  type: journal
+  authors: ["T. Zhou", "P. Xia", "Y. Ye", "J. Du"]
+  title: "Embodied Robot Teleoperation Based on High-Fidelity Visual-Haptic Simulator: Pipe-Fitting Example"
+  venue: "Journal of Construction Engineering and Management, 149(12), 04023129"
+  year: 2023
+  # CV prints "COENG-1391" (truncated); the previous site linked COENG-13916.
+  doi: "10.1061/JCEMD4.COENG-13916"
+
+- id: J08
+  type: journal
+  authors: ["P. Xia", "H. You", "Y. Ye", "J. Du"]
+  title: "ROV Teleoperation via Human Body Motion Mapping: Design and Experiment"
+  venue: "Computers in Industry, 150, 103959"
+  year: 2023
+  doi: "10.1016/j.compind.2023.103959"
+
+- id: J07
+  type: journal
+  authors: ["H. You", "Y. Ye", "T. Zhou", "Q. Zhu", "J. Du"]
+  title: "Robot-Enabled Construction Assembly with Automated Sequence Planning Based on ChatGPT: RoboGPT"
+  venue: "Buildings, 13(7), 1772"
+  year: 2023
+  doi: "10.3390/buildings13071772"
+
+- id: J06
+  type: journal
+  authors: ["Y. Ye", "P. Xia", "T. Zhou", "J. Du"]
+  title: "Spatial Memory of BIM and Virtual Reality: Mental Mapping Study"
+  venue: "Journal of Construction Engineering and Management, 149(7), 04023042"
+  year: 2023
+  doi: "10.1061/JCEMD4.COENG-12808"
+  stage: understanding
+
+- id: J05
+  type: journal
+  authors: ["T. Zhou", "Q. Zhu", "Y. Ye", "J. Du"]
+  title: "Humanlike Inverse Kinematics for Improved Spatial Awareness in Construction Robot Teleoperation: Design and Experiment"
+  venue: "Journal of Construction Engineering and Management, 149(7), 04023044"
+  year: 2023
+  doi: "10.1061/JCEMD4.COENG-13350"
+
+- id: J04
+  type: journal
+  authors: ["Y. Ye", "H. You", "J. Du"]
+  title: "Improved Trust in Human-Robot Collaboration with ChatGPT"
+  venue: "IEEE Access, 11, 55748–55754"
+  year: 2023
+  doi: "10.1109/ACCESS.2023.3282111"
+  stage: collaboration
+
+- id: J03
+  type: journal
+  authors: ["Y. Ye", "T. Zhou", "J. Du"]
+  title: "Robot-Assisted Immersive Kinematic Experience Transfer for Welding Training"
+  venue: "Journal of Computing in Civil Engineering, 37(2), 04023002"
+  year: 2023
+  doi: "10.1061/JCCEE5.CPENG-5138"
+  stage: assistance
+
+- id: J02
+  type: journal
+  authors: ["Y. Ye", "Y. Shi", "D. Srinivasan", "J. Du"]
+  title: "Sensation Transfer for Immersive Exoskeleton Motor Training: Implications of Haptics and Viewpoints"
+  venue: "Automation in Construction, 141, 104411"
+  year: 2022
+  doi: "10.1016/j.autcon.2022.104411"
+  stage: assistance
+
+- id: J01
+  type: journal
+  authors: ["Y. Ye", "Y. Shi", "P. Xia", "J. Kang", "O. Tyagi", "R. K. Mehta", "J. Du"]
+  title: "Cognitive Characteristics in Firefighter Wayfinding Tasks: An Eye-Tracking Analysis"
+  venue: "Advanced Engineering Informatics, 53, 101668"
+  year: 2022
+  doi: "10.1016/j.aei.2022.101668"
+  stage: understanding
+
+# ---------------------------------------------------------------- Conferences
+- id: C24
+  type: conference
+  # Not in the Dec 2026 CV; added by owner request.
+  authors: []   # TODO(owner): author list
+  title: "Benchmarking Risk Attitudes of LLMs"
+  venue: "Conference on Neural Information Processing Systems (NeurIPS)"
+  year: 2026
+  url: "https://openreview.net/forum?id=FlBNkKq775"
+  stage: learning
+
+- id: C23
+  type: conference
+  authors: ["Y. Wang**", "C. Wang", "X. Li", "Z. Teng", "X. Hu", "R. Zhou", "A. Ramezani", "J. Du", "Y. Ye"]
+  title: "Thinking on Its Feet: Terrain-Aware Hierarchical Control with Proprioceptive Feedback for Humanoid Navigation"
+  venue: "IEEE-RAS International Conference on Humanoid Robots (Humanoids), Santa Clara, CA, USA"
+  year: 2026
+  # TODO(owner): link not in CV
+  stage: learning
+
+- id: C22
+  type: conference
+  authors: ["X. Hu**", "Y. F. Yeung", "Y. Wang", "T. Zhou", "F. Xu", "J. Du", "Y. Ye"]
+  title: "UniPrototype: Human-Robot Skill Learning with Uniform Prototypes"
+  venue: "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)"
+  year: 2026
+  url: "https://ieeexplore.ieee.org/abstract/document/11777423"
+  stage: learning
+
+- id: C21
+  type: conference
+  authors: ["X. Li", "Y. Wang**", "X. Hu", "K. Smith", "Y. Ye", "J. Du"]
+  title: "When to Personalize Household Object Search: A Rigidity-Gated Hybrid Policy"
+  venue: "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)"
+  year: 2026
+  arxiv: "2607.00022"
+  stage: learning
+
+- id: C20
+  type: conference
+  authors: ["Z. Wang**", "S. Mendu", "R. D. Dias", "J. Rolston", "S. B. Shafiei", "M. A. Zenati", "Y. Ye"]
+  title: "Semantic-Augmented Surgeon Cognitive Modeling for Surgical Flow Disruptions"
+  venue: "The Hamlyn Symposium on Medical Robotics: Proceedings, Vol. 2026, p. 121"
+  year: 2026
+  # TODO(owner): link not in CV
+  stage: understanding
+
+- id: C19
+  type: conference
+  authors: ["X. Hu**", "Y. Shi", "Y. Ye"]
+  title: "Teleoperation of a Semi-Humanoid for Construction with Underactuated Dexterous Hands"
+  venue: "Computing in Civil Engineering 2025 (i3CE), 563–571"
+  year: 2025
+  doi: "10.1061/9780784486443.062"
+  stage: collaboration
+
+- id: C18
+  type: conference
+  authors: ["Q. Yin", "Y. Ye", "M. Chen", "Y. Shi"]
+  title: "A Teacher–Student Learning Approach to Improve Quadruped Robots’ Autonomous Locomotion and Obstacle Avoidance on Construction Sites"
+  venue: "Computing in Civil Engineering 2025 (i3CE), 572–581"
+  year: 2025
+  doi: "10.1061/9780784486443.063"
+  stage: learning
+
+- id: C17
+  type: conference
+  authors: ["Z. Lin", "Y. Sang", "Y. Ye"]
+  title: "RaycastGrasp: Eye-Gaze Interaction with Wearable Devices for Robotic Manipulation"
+  venue: "2025 IEEE 4th International Conference on Intelligent Reality (ICIR), 1–5"
+  year: 2025
+  # TODO(owner): link not in CV
+  stage: collaboration
+
+- id: C16
+  type: conference
+  authors: ["T. Zhou", "Y. Ye", "Q. Zhu", "W. Vann", "J. Du"]
+  title: "Neurofunctional Insights into Haptic and Visual Feedback Delays in Robot Teleoperation"
+  venue: "Computing in Civil Engineering 2024 (i3CE 2024)"
+  year: 2024
+
+- id: C15
+  type: conference
+  authors: ["J. Du", "Y. Ye", "H. You", "J. Wu", "B. Sun"]
+  title: "Deciphering AI Decision-Making: A Generalizable Framework of Human-AI Misalignment"
+  venue: "Computing in Civil Engineering 2024 (i3CE 2024)"
+  year: 2024
+  stage: understanding
+
+- id: C14
+  type: conference
+  authors: ["H. You", "F. Xu", "Y. Ye", "J. Du"]
+  title: "Semantic: An Advanced Human-Robot Collaboration System Based on FastSAM"
+  venue: "Computing in Civil Engineering 2024 (i3CE 2024)"
+  year: 2024
+
+- id: C13
+  type: conference
+  authors: ["T. Uthai", "T. Zhou", "Y. Ye", "H. You", "J. Du"]
+  title: "Haptic Augmentation System for Soft Object Manipulation in Construction Robot Teleoperation"
+  venue: "Computing in Civil Engineering 2024 (i3CE 2024)"
+  year: 2024
+
+- id: C12
+  type: conference
+  authors: ["Y. Ye", "T. Uthai", "P. Xia", "T. Zhou", "J. Du"]
+  title: "User Experience and Workload Evaluation in Robot-Assisted Virtual Reality Welding Training"
+  venue: "ASCE Construction Research Congress (CRC 2024)"
+  year: 2024
+  doi: "10.1061/9780784485293.011"   # (prev. site)
+
+- id: C11
+  type: conference
+  authors: ["F. Xu", "T. Zhou", "Y. Ye", "J. Du"]
+  title: "Telepresence Robotic Operating System with Mixed Reality"
+  venue: "ASCE Construction Research Congress (CRC 2024)"
+  year: 2024
+  # TODO(owner): link not in CV. The previous site listed a CRC 2024 paper by the same
+  # authors titled "Augmented Telepresence: Enhancing Robot Arm Control with Mixed Reality
+  # for Dexterous Manipulation" (doi 10.1061/9780784485262.074). Same paper? If so, add it.
+
+- id: C10
+  type: conference
+  authors: ["J. Wu", "Y. Ye", "J. Du"]
+  title: "Multi-Objective Reinforcement Learning for Autonomous Drone Navigation in Urban Area"
+  venue: "ASCE Construction Research Congress (CRC 2024)"
+  year: 2024
+  doi: "10.1061/9780784485262.072"   # (prev. site)
+
+- id: C09
+  type: conference
+  authors: ["H. You", "Y. Ye", "F. Xu", "J. Du"]
+  title: "Adaptive Scanning for Improved Stacked Object Detection with RGB and LiDAR"
+  venue: "ASCE Construction Research Congress (CRC 2024)"
+  year: 2024
+  doi: "10.1061/9780784485262.113"   # (prev. site)
+
+- id: C08
+  type: conference
+  authors: ["T. Zhou", "P. Xia", "Y. Ye", "J. Du"]
+  title: "Multisensory Augmentation System for Human-Robot Interaction in Construction"
+  venue: "ASCE Construction Research Congress (CRC 2024)"
+  year: 2024
+
+- id: C07
+  type: conference
+  authors: ["V. Ransing", "J. H. Park", "Y. Ye", "S. Kim", "E. J. Du", "D. Srinivasan"]
+  title: "How Does Perceived Usefulness of an Exoskeleton Change with Virtual Reality Training?"
+  venue: "Proceedings of the Human Factors and Ergonomics Society Annual Meeting, 67(1), 797–798"
+  year: 2023
+  doi: "10.1177/21695067231192544"   # (prev. site)
+
+- id: C06
+  type: conference
+  authors: ["Y. Ye", "F. Xu", "J. Du"]
+  title: "Collaborative Virtual Training with Embodied Physics and Haptic Feedback: Construction Material Handling as an Example"
+  venue: "ASCE International Conference on Computing in Civil Engineering (i3CE 2023)"
+  year: 2023
+  doi: "10.1061/9780784485231.005"   # (prev. site)
+
+- id: C05
+  type: conference
+  authors: ["T. Zhou", "P. Xia", "Y. Ye", "J. Du"]
+  title: "Haptic Augmentation System for Construction Robot Teleoperation"
+  venue: "ASCE International Conference on Computing in Civil Engineering (i3CE 2023)"
+  year: 2023
+  doi: "10.1061/9780784485224.060"   # (prev. site)
+
+- id: C04
+  type: conference
+  # CV truncates this author list with "..."; full list from the previous site.
+  authors: ["J. Hayes", "S. Dwivedi", "R. Karthikeyan", "M. Abujelala", "J. Kang", "Y. Ye", "E. Du", "R. K. Mehta"]
+  title: "Identifying Early Predictors of Learning in VR-Based Drone Training"
+  venue: "Proceedings of the Human Factors and Ergonomics Society Annual Meeting, 66(1), 1872–1876"
+  year: 2022
+  doi: "10.1177/1071181322661254"   # (prev. site)
+  award: "HFES 2022 Best Paper Award"
+
+- id: C03
+  type: conference
+  authors: ["Y. Ye", "Y. Shi", "Y. Lee", "G. Burks", "D. Srinivasan", "J. Du"]
+  title: "Exoskeleton Training through Haptic Sensation Transfer in Immersive Virtual Environment"
+  venue: "ASCE Construction Research Congress (CRC 2022), 560–569"
+  year: 2022
+  doi: "10.1061/9780784483961.059"   # (prev. site)
+
+- id: C02
+  type: conference
+  # CV truncates this author list with "..."; full list from the previous site.
+  authors: ["G. Burks", "Y. Lee", "S. Kim", "Y. Ye", "B. Beiter", "C. Herron", "Y. Shi", "A. Leonessa", "J. Du", "D. Srinivasan"]
+  title: "A Framework for Virtual Reality-Based Motor Skills Training for the Use of Exoskeletons"
+  venue: "Proceedings of the Human Factors and Ergonomics Society Annual Meeting, 65(1), 277–278"
+  year: 2021
+  doi: "10.1177/1071181321651170"   # (prev. site)
+
+- id: C01
+  type: conference
+  authors: ["Y. Ye", "Y. Shi", "J. Du"]
+  title: "Spatial Memory of Building Layout via 2D, 3D, and Virtual Reality"
+  venue: "ASCE International Conference on Computing in Civil Engineering (i3CE 2021), 1293–1301"
+  year: 2021
+  doi: "10.1061/9780784483893.158"   # (prev. site)
+
+# ---------------------------------------------------------------- Preprints
+- id: M05
+  type: preprint
+  authors: ["J. Xu", "X. Hu**", "M. Chen", "S. Wang", "Y. Ye", "Y. Shi"]
+  title: "Quantize by Doing: Task-Guided Mixed-Precision Quantization of Vision-Language-Action Models"
+  venue: "arXiv preprint"
+  year: 2026
+  arxiv: "2610.38661"
+  stage: learning
+
+- id: M04
+  type: preprint
+  authors: ["J. Xu", "X. Hu**", "M. Chen", "P. Gao", "Y. Ye", "Y. Shi"]
+  title: "World Models Dream of Success: Diagnosing and Repairing Failure Insensitivity in Robot World Models"
+  venue: "arXiv preprint"
+  year: 2026
+  arxiv: "2610.09134"
+  stage: learning
+
+- id: M03
+  type: preprint
+  authors: ["Y. Wang**", "J. Xia", "B. Sun", "R. Zhou", "X. Hu", "Y. Shi", "J. Du", "Y. Ye"]
+  title: "PRISM: PRior-guided Imagination Sampling in World Models"
+  venue: "arXiv preprint"
+  year: 2026
+  arxiv: "2606.07974"
+  stage: learning
+
+- id: M02
+  type: preprint
+  authors: ["X. Xiao", "X. Hu**", "Y. Ye", "X. Yue"]
+  title: "CausalGDP: Causality-Guided Diffusion Policies for Reinforcement Learning"
+  venue: "arXiv preprint"
+  year: 2026
+  arxiv: "2602.09207"
+  stage: learning
+
+- id: M01
+  type: preprint
+  authors: ["H. You", "Y. Ye", "T. Zhou", "J. Du"]
+  title: "Force-Based Robotic Imitation Learning: A Two-Phase Approach for Construction Assembly Tasks"
+  venue: "arXiv preprint"
+  year: 2025
+  arxiv: "2501.14942"
+
+# ---------------------------------------------------------------- Patents
+- id: P02
+  type: patent
+  authors: ["J. Du", "Y. Ye", "F. Xu", "P. Xia", "H. You"]
+  title: "Adaptive LiDAR Scanning Based on RGB Information"
+  venue: "U.S. Patent Application 19/258,429 (University of Florida Research Foundation)"
+  year: 2026
+  stage: learning
+
+- id: P01
+  type: patent
+  authors: ["J. Du", "Y. Ye"]
+  title: "Systems and Methods for Remote Transferring of Sensation to Guide Physical Motor Training"
+  venue: "U.S. Patent 12,400,553 (University of Florida Research Foundation)"
+  year: 2025
+  stage: assistance

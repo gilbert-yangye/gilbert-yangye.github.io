@@ -1,11 +1,13 @@
 ---
+title: Yuhai Wang
 name: Yuhai Wang
 position: gradstudent
 avatar: Yuhai.png
 joined: 2025
+role_title: "Ph.D. Student"
 ---
 
-<img width="300" src="{{site.baseurl}}/images/people/{{page.avatar}}" data-action="zoom">
+<img width="300" src="{{site.baseurl}}/images/people/{{page.avatar}}" alt="Yuhai Wang" data-action="zoom">
 
 - _Ph.D. Student_<br>
 

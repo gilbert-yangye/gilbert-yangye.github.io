@@ -1,0 +1,48 @@
+# Research thrusts, in rail order. Drives research/index.md and
+# _includes/research-rail.html. `selected` IDs resolve against _data/publications.yml.
+# Selected work: 3-4 per thrust, chosen by novelty and venue (top AI/robotics
+# conferences > top non-robotics journals = robotics journals > regular journals;
+# no non-AI/robotics conferences or open-access journals; arXiv OK if novel).
+- id: learning
+  step: "01"
+  stage: Learning
+  role: Robots learn skills
+  title: Embodied AI and Robot Learning
+  image: /images/research/Embodied_AI.png
+  webp: /images/research/Embodied_AI.webp
+  alt: "UniPrototype framework learning from human and robot videos, a dexterous robot hand catching and spinning a rod, a select-reset-learn loop, a humanoid robot stepping onto a pallet, and a robot arm placing a wooden block in simulation."
+  description: "We build robots that learn physical skills, such as grasping novel objects, using tools, and walking over rough terrain, from human demonstrations, physics-grounded reasoning, and learned world models, including perception and autonomy for construction sites."
+  selected: [C24, C22, C23, C21, M03]
+
+- id: collaboration
+  step: "02"
+  stage: Collaboration
+  role: Robots work with people
+  title: Human-Robot Interaction and Teleoperation
+  image: /images/post/HRI.gif
+  alt: ""
+  description: "Skilled robots still need to work with people. We design interfaces that let people direct and share control with robots naturally, through body motion, eye gaze, haptics, and wearable sensing, especially when robots operate remotely or in hazardous environments."
+  selected: [J21, J14, J08]
+
+- id: understanding
+  step: "03"
+  stage: Understanding
+  role: AI understands people
+  title: Cognitive Science and Cognitive Digital Twins
+  image: /images/research/DigitalTwin.png
+  webp: /images/research/DigitalTwin.webp
+  alt: "fNIRS sensor layout over the brain, an fNIRS cap on a mannequin head, and a plot of accuracy versus response time showing a Pareto frontier of decision strategies."
+  description: "Good collaboration depends on understanding the human partner. We study how people perceive, remember, and decide when working with machines, using eye tracking, brain imaging (fNIRS), and cognitive modeling, and turn those insights into cognitive digital twins that anticipate workload, errors, and disruptions, from surgical teams to mixed-reality users."
+  selected: [J23, J01, J06]
+
+- id: assistance
+  step: "04"
+  stage: Assistance
+  role: AI helps people grow
+  title: Workforce Training and Immersive Learning
+  image: /images/research/Workforce.png
+  webp: /images/research/Workforce.webp
+  figure_class: thrust__figure--short   # square image: keep height in line with the wide ones
+  alt: "Offshore wind turbine surrounded by workforce challenges (technical complexity, evolving best practices, safety management, changing offshore environment) and training goals (career exposure, technical expertise, motivation and mental preparedness)."
+  description: "With that understanding, robots and AI can help people grow. We build VR, haptic, and robot-assisted training systems that transfer the feel of expert skills to learners, and apply them to the workforce needs of construction and offshore wind."
+  selected: [J16, J22, J02, J19]

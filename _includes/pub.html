@@ -1,0 +1,29 @@
+{%- comment -%}
+  Renders one publication from _data/publications.yml.
+  Params: p (the entry), compact (true = title + link only).
+{%- endcomment -%}
+{%- assign p = include.p -%}
+{%- capture href -%}{%- if p.doi -%}https://doi.org/{{ p.doi }}{%- elsif p.arxiv -%}https://arxiv.org/abs/{{ p.arxiv }}{%- elsif p.url -%}{{ p.url }}{%- endif -%}{%- endcapture -%}
+{%- capture linklabel -%}{%- if p.doi -%}DOI{%- elsif p.arxiv -%}arXiv{%- elsif p.url -%}Link{%- endif -%}{%- endcapture -%}
+{%- if include.compact -%}
+{%- if href != "" -%}<a href="{{ href }}">{{ p.title }}</a>{%- else -%}{{ p.title }}{%- endif -%}
+<span class="pub-meta"> ({% if p.type == "patent" %}patent, {% elsif p.type == "preprint" %}preprint, {% endif %}{{ p.year }})</span>
+{%- else -%}
+<span class="pub-authors">
+{%- for a in p.authors -%}
+  {%- if a contains "**" -%}
+    {%- assign name = a | remove: "**" -%}
+    <span class="pub-student" title="Lab student">{{ name }}</span><sup class="pub-student-mark">&#9670;</sup>
+  {%- elsif a == "Y. Ye" -%}
+    <strong>Y. Ye</strong>
+  {%- else -%}
+    {{ a }}
+  {%- endif -%}
+  {%- unless forloop.last -%}, {% endunless -%}
+{%- endfor -%}
+</span>.
+<span class="pub-title">{{ p.title }}.</span>
+<span class="pub-venue"><em>{{ p.venue }}</em>, {{ p.year }}.</span>
+{%- if href != "" %} <a class="pub-link" href="{{ href }}">[{{ linklabel }}]</a>{%- endif -%}
+{%- if p.award %} <span class="pub-award"><i class="fa fa-trophy"></i> {{ p.award }}</span>{%- endif -%}
+{%- endif -%}

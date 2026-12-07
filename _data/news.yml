@@ -1,8 +1,67 @@
-- date: 2025-09-01
-  details: Welcome, Yuhai Wang, joining the lab as a Ph.D. student! 
+# Lab news. File order = display order (newest first); dates are display strings
+# and are never parsed or sorted. /news/ shows all.
+# Fields: date, text (Markdown allowed), link (optional).
 
-- date: 2025-08-24
-  details: Our lab received an NSF funding (#2526200) for researching an intelligent immersive learning system for offshore wind industries.
+- date: "Dec 2026"
+  text: "Dr. Ye receives a joint appointment in the Department of Mechanical and Industrial Engineering."
 
-- date: 2025-01-01
-  details: Welcome, Xiao Hu, joining the lab as a Ph.D. student!
+- date: "Dec 2026"
+  text: "The lab receives a gift from LYA Robotics to support research on embodied AI for robotic tool use."
+
+- date: "Nov 2026"
+  text: "Dr. Ye gives an invited talk at MIT: \"From Human Intelligence to Embodied AI: Learning, Assistance, and Collaboration.\""
+
+- date: "Oct 2026"
+  text: "\"Thinking on Its Feet: Terrain-Aware Hierarchical Control with Proprioceptive Feedback for Humanoid Navigation\" (Yuhai Wang et al.) is accepted to IEEE-RAS Humanoids 2026 in Santa Clara, CA."
+
+- date: "Oct 2026"
+  text: "The lab begins a research collaboration with Meta Project Aria and receives two Aria Gen 2 glasses."
+
+- date: "Sept 2026"
+  text: "Welcome, Zening Teng, joining the lab as a Ph.D. student!"
+  link: /people/ZeningTeng/
+
+- date: "Jun 2026"
+  text: "Two papers accepted to IROS 2026: \"UniPrototype: Human-Robot Skill Learning with Uniform Prototypes\" (Xiao Hu et al.) and \"When to Personalize Household Object Search: A Rigidity-Gated Hybrid Policy.\""
+
+- date: "Jun 2026"
+  text: "Paper on semantic-augmented surgeon cognitive modeling for surgical flow disruptions at the Hamlyn Symposium on Medical Robotics 2026."
+
+- date: "2026"
+  text: "Xiao Hu's paper \"Physics-Grounded Rapid Grasp Pose Synthesis for Novel Objects\" is accepted in Advanced Robotics Research (Wiley)."
+  link: https://doi.org/10.1002/adrr.70197
+
+- date: "2026"
+  text: "\"Cognitive Digital Twins in Surgery: Insights from an International Multidisciplinary Workshop\" is published in IEEE Transactions on Medical Robotics and Bionics."
+
+- date: "2026"
+  text: "New preprints on world models (PRISM; failure insensitivity in robot world models), task-guided quantization of vision-language-action models, and causality-guided diffusion policies."
+
+- date: "Jan 2026"
+  text: "Two new projects begin: DARPA CAMeRA Phase II on cognitive assurance for mixed reality, and the MassCEC ARROW Center on offshore wind workforce and resilience (Dr. Ye is co-PI on both)."
+
+- date: "Oct 2025"
+  text: "The lab receives an NSF ExLENT award (#2526200) to build an intelligent immersive learning system for the offshore wind workforce."
+
+- date: "2025"
+  text: "Dr. Ye receives a Best Paper Award at the 2025 IEEE International Conference on Intelligent Reality (ICIR), which he co-chaired in Boston."
+
+- date: "2025"
+  text: "U.S. Patent 12,400,553 granted: \"Systems and methods for remote transferring of sensation to guide physical motor training.\""
+
+- date: "2025"
+  text: "Two papers at ASCE i3CE 2025 in New Orleans on semi-humanoid teleoperation and quadruped locomotion on construction sites."
+
+- date: "2025"
+  text: "Dr. Ye gives an invited workshop talk, \"Cognitive Digital Twins: An Emerging Field,\" at the Hamlyn Symposium on Medical Robotics 2025 in London."
+
+- date: "Sept 2025"
+  text: "Welcome, Yuhai Wang, joining the lab as a Ph.D. student!"
+  link: /people/YuhaiWang/
+
+- date: "Jan 2025"
+  text: "Welcome, Xiao Hu, joining the lab as a Ph.D. student!"
+  link: /people/JerryXiaoHu/
+
+- date: "Jan 2025"
+  text: "Dr. Ye joins Northeastern University as an Assistant Professor."

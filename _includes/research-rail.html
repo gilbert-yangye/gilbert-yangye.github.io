@@ -1,0 +1,23 @@
+{%- comment -%}
+  The research "rail": four numbered stages linking to sections of the research (home) page.
+  Params:
+    compact - true on the home page (number + stage label only, smaller)
+    base    - prefix for anchors: "" on the research page, "/" elsewhere
+{%- endcomment -%}
+<nav class="rail{% if include.compact %} rail--compact{% endif %}" aria-label="Research thrusts">
+  <ol class="rail__list">
+    {%- for t in site.data.research %}
+    <li class="rail__item">
+      <a class="rail__node" href="{{ include.base }}#{{ t.id }}">
+        <span class="rail__num">{{ t.step }}</span>
+        <span class="rail__text">
+          <span class="rail__stage">{{ t.stage }}</span>
+          {%- unless include.compact %}
+          <span class="rail__role">{{ t.role }}</span>
+          {%- endunless %}
+        </span>
+      </a>
+    </li>
+    {%- endfor %}
+  </ol>
+</nav>

@@ -2,13 +2,12 @@
 # Basic
 name:               "Cognitive Robotics & AI for Future Technology (CRAFT) Lab"
 title:              "CRAFT Lab at Northeastern University"
-description:        "The CRAFT Lab is a research group at Northeastern University."
+description:        "The CRAFT Lab at Northeastern University connects human intelligence and embodied AI, building robots that learn and collaborate with people, and AI that understands and assists them."
 
 
 # URL
-url:                https://gilbert-yangye.github.io/
-baseurl:            
-#baseurl:            "" #For Root Domain
+url:                "https://gilbert-yangye.github.io"
+baseurl:            ""
 permalink:          /:year/:month/:day/:title.html
 
 # Markdown
@@ -19,22 +18,18 @@ highlighter:        rouge
 
 # Navigation
 nav:
-  - name:           "home"
+  - name:           "research"
     href:           "/"
-  - name:           "opportunities"
-    href:           "/opportunities"
-  #- name:           "about"
-  #  href:           "/about"
-  #- name:           "publications"
-  #  href:           "/publication"
   - name:           "people"
-    href:           "/people"
-#   - name:           "abstracts"
-#     href:           "/abstracts"
-#  - name:           "lab teachings"
-#    href:           "/presentations"
-  - name:           "Research"
-    href:           "/research"
+    href:           "/people/"
+  - name:           "news"
+    href:           "/news/"
+  - name:           "opportunities"
+    href:           "/opportunities/"
+
+# Comments (Disqus) are disabled site-wide.
+comments:           false
+
 # Sass
 sass:
   style:            :compressed

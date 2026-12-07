@@ -1,0 +1,12 @@
+{%- comment -%}
+  News list from _data/news.yml in file order. Param: limit (optional).
+{%- endcomment -%}
+{%- assign n = include.limit | default: site.data.news.size -%}
+<ul class="news-list">
+  {%- for item in site.data.news limit: n %}
+  <li>
+    {%- if item.date and item.date != "" %}<span class="news-date">{{ item.date }}</span>{% endif %}
+    <span class="news-text">{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% if item.link %} <a href="{{ item.link }}">&rarr;</a>{% endif %}</span>
+  </li>
+  {%- endfor %}
+</ul>
