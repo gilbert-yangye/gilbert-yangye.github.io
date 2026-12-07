@@ -11,7 +11,7 @@
   image: /images/research/Embodied_AI.png
   webp: /images/research/Embodied_AI.webp
   alt: "UniPrototype framework learning from human and robot videos, a dexterous robot hand catching and spinning a rod, a select-reset-learn loop, a humanoid robot stepping onto a pallet, and a robot arm placing a wooden block in simulation."
-  description: "We build robots that learn physical skills, such as grasping novel objects, using tools, and walking over rough terrain, from human demonstrations, physics-grounded reasoning, and learned world models, including perception and autonomy for construction sites."
+  description: "We build robots that learn physical skills, such as grasping novel objects, using tools, and walking over rough terrain, from human demonstrations, physics-grounded reasoning, and learned world models, including perception and autonomy for civil infrastructure."
   selected: [C24, C22, C23, C21, M03]
 
 - id: collaboration
@@ -44,5 +44,5 @@
   webp: /images/research/Workforce.webp
   figure_class: thrust__figure--short   # square image: keep height in line with the wide ones
   alt: "Offshore wind turbine surrounded by workforce challenges (technical complexity, evolving best practices, safety management, changing offshore environment) and training goals (career exposure, technical expertise, motivation and mental preparedness)."
-  description: "With that understanding, robots and AI can help people grow. We build VR, haptic, and robot-assisted training systems that transfer the feel of expert skills to learners, and apply them to the workforce needs of construction and offshore wind."
+  description: "With that understanding, robots and AI can help people grow. We build VR, haptic, and robot-assisted training systems that transfer the feel of expert skills to learners, and apply them to the workforce needs of civil infrastructure."
   selected: [J16, J22, J02, J19]

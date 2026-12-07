@@ -10,8 +10,6 @@ permalink: /
 
 {% include research-rail.html base="" %}
 
-<p class="research-domains">Where we work: construction sites · offshore wind · healthcare and surgery · homes</p>
-
 {% for t in site.data.research %}
 {%- assign next = site.data.research[forloop.index] -%}
 <section id="{{ t.id }}" class="thrust">

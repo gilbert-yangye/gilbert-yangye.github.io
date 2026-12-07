@@ -7,7 +7,7 @@ permalink: /opportunities/
 Dr. **Yang (Gilbert) Ye** is an **Assistant Professor** in the Department of Civil and Environmental Engineering at **Northeastern University**, with a joint appointment in the Department of Mechanical and Industrial Engineering. He directs the CRAFT Lab; see his [profile page](/people/GilbertYangYe/) for more.
 
 ### Research
-Our [research](/) connects human intelligence and embodied AI along four connected thrusts: robots that [learn physical skills](/#learning), robots that [collaborate with people](/#collaboration), AI that [understands how people perceive, decide, and learn](/#understanding), and robots and AI that [assist people in building skills](/#assistance). Along the way you'll work with VR/AR, wearable and egocentric sensing, human physiological sensing, world models, and many kinds of robots, including arms, dexterous hands, humanoids, quadrupeds, exoskeletons, and underwater and aerial robots, in settings from construction sites and offshore wind to surgery and homes.
+Our [research](/) connects human intelligence and embodied AI along four connected thrusts: robots that [learn physical skills](/#learning), robots that [collaborate with people](/#collaboration), AI that [understands how people perceive, decide, and learn](/#understanding), and robots and AI that [assist people in building skills](/#assistance). Along the way you'll work with VR/AR, wearable and egocentric sensing, human physiological sensing, world models, and many kinds of robots, including arms, dexterous hands, humanoids, quadrupeds, exoskeletons, and underwater and aerial robots, in settings from engineering sites in the field to healthcare and built environments.
 
 
 ### Ph.D. Hiring
