@@ -10,6 +10,10 @@ Dr. **Yang (Gilbert) Ye** is an **Assistant Professor** in the Department of Civ
 Our [research](/) connects human intelligence and embodied AI along four connected thrusts: robots that [learn physical skills](/#learning), robots that [collaborate with people](/#collaboration), AI that [understands how people perceive, decide, and learn](/#understanding), and robots and AI that [assist people in building skills](/#assistance). Along the way you'll work with VR/AR, wearable and egocentric sensing, human physiological sensing, world models, and many kinds of robots, including arms, dexterous hands, humanoids, quadrupeds, exoskeletons, and underwater and aerial robots, in settings from engineering sites in the field to healthcare and built environments.
 
 
+### Research Internship
+To apply, email your **CV** to **gilbert.application@gmail.com**, highlighting the keywords or research areas you are interested in and proposing projects (if applicable).
+Interns are supported with mentorship, computing resources, and equipment. Travel support and a stipend may be available depending on performance.
+
 ### Ph.D. Hiring
 We are recruiting **Ph.D. students for Spring 2027 and Fall 2027 admission**. Please drop me an email at **gilbert.application@gmail.com** with your:
 - CV, including your GPA, ranking, and a summary of your past research experience and publications;
@@ -29,10 +33,6 @@ Note that due to the high volume of applications, I cannot respond to all emails
 - Master's degree.
 - Demonstrated experience in independent research.
 - Experience with PyTorch, ROS/ROS 2, or robot simulation (e.g., Isaac Sim, MuJoCo).
-
-#### Research Opportunities for undergraduate/master students
-If you are a current undergraduate/master student, you are welcome to reach out for research opportunities or thesis advisory. 
-Please contact me at **gilbert.application@gmail.com** with your transcript and a short cover letter that briefly introduces your background, availability, and interests.
 
 #### Post-doctoral researcher
 If you are interested in postdoctoral opportunities, please e-mail me with the subject "Postdoc inquiry - in response to your website". Please explain how you could contribute to the group, describe your prior research, and plan for future research. Please also include your CV and google scholar (or equivalent) page.
